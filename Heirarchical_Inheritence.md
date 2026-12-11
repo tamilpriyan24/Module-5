@@ -102,3 +102,7 @@ Age: 25
 Patient ID: P201
 Disease: Fever
 ```
+
+Result
+
+Thus how **Hierarchical Inheritance**  method is used.
